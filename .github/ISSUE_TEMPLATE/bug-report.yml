@@ -1,0 +1,99 @@
+name: Bug report
+description: Wrong number, missing region, NaN, or other issue in an EXIOBASE dataset.
+title: "[bug] "
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. If you'd rather report privately (or want to
+        attach files), email **exiobase-support@googlegroups.com** - email
+        reports feed straight into our triage workflow. Otherwise fill in
+        what you can below; skip anything you don't know. Don't worry about
+        getting the repo right - we triage from here.
+
+  - type: input
+    id: release
+    attributes:
+      label: EXIOBASE release
+      description: Version of the dataset you're looking at.
+      placeholder: "3.11"
+    validations:
+      required: true
+
+  - type: input
+    id: year
+    attributes:
+      label: Year(s)
+      description: One year, a range, or "all".
+      placeholder: "2020, or 2015-2022"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: artefact
+    attributes:
+      label: Artefact
+      description: Which EXIOBASE file or table?
+      options:
+        - MRSUT (supply / use / final_demand / value_added)
+        - MRIOT pxp (Z / Y / x)
+        - MRIOT ixi (Z / Y / x)
+        - SIOT (single-region IOT)
+        - MarketShare
+        - Extension (energy / water / materials / labour / FAO / emissions)
+        - Documentation
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Where in the data
+      description: File name, sheet, row/column or array index of the affected cell(s).
+      placeholder: "supply.csv, region=US, sector=Manufacture of basic iron and steel"
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: What you observed
+      description: The value, NaN, missing entry, or pattern you saw. Paste a small snippet (not a screenshot) where possible.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: The correct value, range, or a citation for what it should be. "Don't know but it looks wrong because X" is also fine.
+
+  - type: dropdown
+    id: reader
+    attributes:
+      label: How you read the data
+      options:
+        - pymrio
+        - Raw CSV / TSV
+        - MATLAB
+        - Excel
+        - An EXIOBASE-derived tool (footprint, GLAM, ...)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction (optional)
+      description: A short code snippet, file path, or steps that show the issue.
+      render: python
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues in this repo for duplicates.
+        - label: I understand anything posted here is public; confidential context should go to exiobase-support@googlegroups.com instead.

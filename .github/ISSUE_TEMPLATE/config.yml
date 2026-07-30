@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email the support desk (preferred)
+    url: https://groups.google.com/g/exiobase-support
+    about: Email exiobase-support@googlegroups.com. Email reports feed straight into our triage workflow and can carry confidential context you may not want on a public tracker.
+  - name: I know the repo
+    url: https://github.com/EXIOBASE
+    about: If you know which public repo is at fault, file directly there. The org landing page maps repos to their function.
+  - name: Feature request for new methodology
+    url: https://github.com/EXIOBASE
+    about: New extensions, new accounts, new sources - email us or file on the relevant public code repo so the discussion sits next to the code.
