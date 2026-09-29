@@ -2,7 +2,7 @@
 
 **Front door for bug reports against the EXIOBASE data products.**
 
-Found a wrong number, missing region, or unexpected value in a released
+Found a wrong number, missing or unexpected value in a released
 EXIOBASE dataset? Report it here or by email. We triage every report and
 route it to the right build step.
 
@@ -18,27 +18,12 @@ using the bug-report form. Anything you post here is public.
 
 ## When to report here
 
-- You found a wrong number, missing region, or unexpected NaN in a
+- You found a wrong number, missing values, or unexpected NaN in a
   released EXIOBASE dataset and don't know which build step produced it.
 - You're a downstream user (footprint analyst, researcher, tool builder)
   and don't track which sub-repo owns which extension.
 - Documentation contradicts the data and you want one of them fixed.
 
-## When NOT to report here
-
-- You already know which public repo is at fault. **File directly in that
-  repo.** See the [org landing page](https://github.com/EXIOBASE) for the
-  map of public repositories.
-- It's a feature request for new methodology. Email us, or open it on the
-  relevant public code repo so the discussion sits next to the code.
-
-## What happens after you report
-
-1. A maintainer triages within roughly a week.
-2. The report is routed to the internal tracker or the owning code
-   repository. Public issues get a note in the thread when the fix lands
-   in a release.
-3. Confirmed data issues are added to the known-issues list below.
 
 ## What to include
 
