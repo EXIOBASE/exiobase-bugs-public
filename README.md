@@ -36,9 +36,9 @@ using the bug-report form. Anything you post here is public.
 
 ## Known issues by release
 
-A curated list of confirmed, public-facing data issues, organised by
-EXIOBASE version, will be maintained here (which releases are affected,
-workarounds, and the release that fixes each one). Not yet populated.
+**[KNOWN_ISSUES.md](KNOWN_ISSUES.md)**: confirmed data issues in the
+EXIOBASE releases published on Zenodo, by version, with workarounds where
+they exist.
 
 ## See also
 
