@@ -45,3 +45,9 @@ they exist.
 - [EXIOBASE on Zenodo](https://zenodo.org/communities/exiobase) - DOI-stamped releases.
 - [exiobase.eu](https://www.exiobase.eu) - public-facing site.
 - [Org landing page](https://github.com/EXIOBASE) - what lives where.
+
+## Licence
+
+Everything in this repository is licensed under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+See [LICENSE](LICENSE).
